@@ -280,8 +280,8 @@ Request body:
 | `latitude` | number | N | decimal | 위도 WGS84 | `37.469075` |
 | `longitude` | number | N | decimal | 경도 WGS84 | `126.450517` |
 | `timezone` | string | N | max 50 | IANA 타임존 | `Asia/Seoul` |
-| `airportTypeCd` | string | Y | max 10 | 공항 유형 코드. `COMMON_CODE`의 `UP_CD=AIRPORT_TYPE` | `I` |
-| `airportStatCd` | string | Y | max 10 | 공항 상태 코드. `COMMON_CODE`의 `UP_CD=AIRPORT_STAT` | `OP` |
+| `airportTypeCd` | string | Y | max 10 | 공항 유형 코드. `TBL_CMN_CD`의 `UP_CD=AIRPORT_TYPE` | `I` |
+| `airportStatCd` | string | Y | max 10 | 공항 상태 코드. `TBL_CMN_CD`의 `UP_CD=AIRPORT_STAT` | `OP` |
 | `useYn` | string | N | max 1 | 사용 여부. 미입력 시 `Y` | `Y` |
 
 ```json
